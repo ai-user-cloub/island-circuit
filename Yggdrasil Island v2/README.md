@@ -4,6 +4,18 @@
 
 Download `index.html` for offline play. Choose **How to play** to open the rules during a game.
 
+## Print and play
+
+Choose [US Letter](./Yggdrasil-v2-Letter.pdf) or [A4](./Yggdrasil-v2-A4.pdf). Both kits contain the same 17 pages. Print single-sided at **100% or Actual size**. Measure the 50 mm line on page 1 before cutting.
+
+| Players | Component pages |
+| --- | --- |
+| 2 | 2–5, 7, 10–12 |
+| 3 | 2–6, 8, 10–13 |
+| 4 | 2–6, 9–14 |
+
+Page 1 shows how to assemble the wheel and island holders. Page 15 has optional shared counters. Pages 16–17 contain the table rules. Supply a split pin for the wheel and a ship, a starting house, ten spare pieces and a score marker for each player.
+
 ## Rules
 
 ## 01 · Yggdrasil Island v2
